@@ -1,0 +1,31 @@
+member_id,name,birth_date,gender,region,branch,rank,join_date,phone,email,attendance_count,training_level,instructor,last_graduation_date,notes
+PSHT1001,Agus Santoso,2004-05-05,L,Jawa Barat,Cabang Medan,Tingkat 1 (Sabuk Putih),2017-09-30,08339670711,agus.santoso@example.com,35,Pemula,Pak Darman,2022-05-23,Tidak hadir rutin
+PSHT1002,Budi Pratama,1991-12-14,P,Jawa Barat,Cabang Bandung,Pra-Dasar,2017-06-14,08349817734,budi.pratama@example.com,129,Pemula,Bu Lestari,2019-01-22,Tidak hadir rutin
+PSHT1003,Dewi Rahmawati,1999-05-30,L,Sumatera Barat,Cabang Yogyakarta,Tingkat 1 (Sabuk Putih),2024-01-29,08106977991,dewi.rahmawati@example.com,194,Menengah,Pak Darman,,Cuti kerja
+PSHT1004,Eka Wijaya,1996-03-26,L,Banten,Cabang Surabaya,Pra-Dasar,2016-01-15,08507943839,eka.wijaya@example.com,24,Lanjut,Bu Rini,2019-12-01,Cuti kerja
+PSHT1005,Fajar Saputra,2008-02-07,L,Sumatera Barat,Cabang Yogyakarta,Pra-Dasar,2025-05-05,08506448196,fajar.saputra@example.com,20,Lanjut,Pak Darman,,Cuti kerja
+PSHT1006,Gina Kusuma,2002-12-13,L,Jawa Tengah,Cabang Bandung,Tingkat 4 (Sabuk Merah),2017-07-22,08930075810,gina.kusuma@example.com,74,Pemula,Pak Jaya,2022-11-27,
+PSHT1007,Hadi Haryanto,1998-07-11,P,Sumatera Barat,Cabang Medan,Tingkat 5 (Sabuk Hitam),2019-02-03,08274648506,hadi.haryanto@example.com,94,Lanjut,Pak Jaya,2023-05-05,Cuti kerja
+PSHT1008,Indra Suryani,2005-09-28,L,Jawa Timur,Cabang Yogyakarta,Tingkat 4 (Sabuk Merah),2017-09-29,08275452091,indra.suryani@example.com,118,Instruktur,Bu Rini,2021-10-28,Tidak hadir rutin
+PSHT1009,Joko Prabowo,1994-12-05,P,Jawa Barat,Cabang Semarang,Tingkat 5 (Sabuk Hitam),2015-05-12,08964411347,joko.prabowo@example.com,80,Instruktur,Bu Rini,2016-03-22,Aktif di lomba regional
+PSHT1010,Kiki Ardianto,2010-06-25,P,Banten,Cabang Medan,Tingkat 2 (Sabuk Kuning),2019-06-09,08790256940,kiki.ardianto@example.com,117,Menengah,Bu Rini,2020-09-16,Aktif di lomba regional
+PSHT1011,Lina Utami,2006-09-16,P,Sumatera Utara,Cabang Yogyakarta,Tingkat 2 (Sabuk Kuning),2019-01-22,08335493870,lina.utami@example.com,35,Instruktur,Pak Slamet,2023-10-15,
+PSHT1012,Maya Wibowo,2009-04-25,L,Jawa Timur,Cabang Medan,Dasar,2023-11-19,08830661141,maya.wibowo@example.com,108,Pemula,Pak Budi,,Tidak hadir rutin
+PSHT1013,Nia Setiawan,2000-07-01,P,Jawa Barat,Cabang Medan,Tingkat 4 (Sabuk Merah),2016-04-14,08831980933,nia.setiawan@example.com,226,Lanjut,Pak Darman,2018-09-07,
+PSHT1014,Oka Nugroho,1996-08-01,P,Jawa Timur,Cabang Jakarta 1,Pra-Dasar,2025-09-11,08875340444,oka.nugroho@example.com,224,Lanjut,Bu Lestari,,Aktif di lomba regional
+PSHT1015,Putri Kurniawan,2001-05-21,L,DKI Jakarta,Cabang Medan,Tingkat 3 (Sabuk Hijau),2021-10-30,08313579170,putri.kurniawan@example.com,39,Lanjut,Pak Jaya,2025-05-06,Tidak hadir rutin
+PSHT1016,Rian Anggraeni,2010-08-08,L,DIY,Cabang Jakarta 1,Pra-Dasar,2016-04-03,08489747629,rian.anggraeni@example.com,224,Lanjut,Pak Jaya,2017-01-26,Aktif di lomba regional
+PSHT1017,Sari Putra,2009-09-10,L,Jawa Tengah,Cabang Medan,Tingkat 2 (Sabuk Kuning),2024-02-25,08174316370,sari.putra@example.com,250,Menengah,Pak Jaya,,Calon Instruktor
+PSHT1018,Teguh Halim,2002-05-01,L,DKI Jakarta,Cabang Yogyakarta,Tingkat 5 (Sabuk Hitam),2021-10-20,08554340903,teguh.halim@example.com,246,Menengah,Bu Lestari,,Aktif di lomba regional
+PSHT1019,Umi Kusnadi,2005-12-28,P,Sumatera Utara,Cabang Medan,Tingkat 4 (Sabuk Merah),2019-03-10,08570406376,umi.kusnadi@example.com,230,Instruktur,Pak Slamet,2021-01-25,Aktif di lomba regional
+PSHT1020,Vina Rahayu,1991-06-09,P,Jawa Barat,Cabang Yogyakarta,Tingkat 3 (Sabuk Hijau),2017-07-31,08731832764,vina.rahayu@example.com,56,Pemula,Pak Slamet,2022-01-15,
+PSHT1021,Wahyu Aditya,1995-02-19,L,Jawa Barat,Cabang Surabaya,Pra-Dasar,2020-10-06,08355555531,wahyu.aditya@example.com,71,Instruktur,Pak Jaya,2024-04-12,Aktif di lomba regional
+PSHT1022,Xena Bahar,2006-03-23,P,Banten,Cabang Jakarta 1,Tingkat 5 (Sabuk Hitam),2019-07-26,08304451095,xena.bahar@example.com,24,Pemula,Pak Darman,2022-06-22,Cuti kerja
+PSHT1023,Yusuf Cahya,1999-07-02,P,Sumatera Barat,Cabang Medan,Pra-Dasar,2022-07-21,08801642483,yusuf.cahya@example.com,165,Pemula,Pak Slamet,2025-04-20,Cuti kerja
+PSHT1024,Zul Darmawan,2007-12-16,L,Banten,Cabang Semarang,Dasar,2021-01-05,08581695135,zul.darmawan@example.com,35,Instruktur,Pak Jaya,2023-01-25,Calon Instruktor
+PSHT1025,Raka Elvira,1995-08-09,L,Sumatera Barat,Cabang Yogyakarta,Pra-Dasar,2015-07-27,08800235246,raka.elvira@example.com,138,Pemula,Pak Slamet,2020-04-14,Aktif di lomba regional
+PSHT1026,Dina Fikri,1993-09-24,P,Sumatera Barat,Cabang Jakarta 1,Dasar,2024-09-11,08530613729,dina.fikri@example.com,231,Pemula,Pak Jaya,,
+PSHT1027,Farah Ginting,1998-10-04,P,Sumatera Barat,Cabang Surabaya,Tingkat 2 (Sabuk Kuning),2022-10-24,08884374109,farah.ginting@example.com,200,Instruktur,Pak Jaya,2024-05-14,Cuti kerja
+PSHT1028,Guntur Hasan,1994-11-19,L,Jawa Barat,Cabang Medan,Tingkat 1 (Sabuk Putih),2015-08-23,08153839920,guntur.hasan@example.com,149,Instruktur,Bu Lestari,2020-11-30,Tidak hadir rutin
+PSHT1029,Hendra Irawan,1993-07-13,L,Jawa Tengah,Cabang Semarang,Pra-Dasar,2021-09-03,08172972420,hendra.irawan@example.com,172,Menengah,Pak Budi,2022-11-02,Tidak hadir rutin
+PSHT1030,Siti Jamal,1995-07-10,L,Jawa Tengah,Cabang Jakarta 1,Tingkat 4 (Sabuk Merah),2021-07-18,08706907788,siti.jamal@example.com,133,Lanjut,Bu Rini,2023-03-08,Cuti kerja
